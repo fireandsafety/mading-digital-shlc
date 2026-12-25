@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Direktori Dokter — Siloam Hospitals Lippo Cikarang</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0a1e5e">
+<link rel="icon" href="img/icon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--navy:#0a1e5e;--gold:#f5b324;--ink:#1b1f33;--mut:#5b627a;--bg:#f4f6fb;--line:#dfe3ee}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.45}
+header{background:var(--navy);color:#fff;padding:14px 16px;border-bottom:3px solid var(--gold)}
+.in{max-width:1100px;margin:0 auto}
+header .in{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header img{height:34px;background:#fff;border-radius:8px;padding:4px 8px}
+header h1{font-size:1.15rem;font-weight:800}header p{font-size:.8rem;opacity:.85}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 16px;border-bottom:1px solid var(--line)}
+.bar .in{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+input[type=search],select{font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;min-height:44px}
+input[type=search]{flex:1 1 220px}
+label.cek{display:flex;gap:6px;align-items:center;font-size:.9rem}
+main{padding:16px}h2{font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;color:var(--navy);margin:18px 0 8px;font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:10px}
+.k{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.k b{display:block;font-weight:700;overflow-wrap:anywhere}.k span.sp{font-size:.85rem;color:var(--mut)}
+.p{display:inline-block;margin:6px 6px 0 0;padding:2px 9px;border-radius:99px;font-size:.74rem;font-weight:700}
+.on{background:#dcfce7;color:#166534}.cu{background:#fef3c7;color:#92400e}
+.k a{display:inline-block;margin-top:6px;color:var(--navy);font-weight:600;text-decoration:none;font-size:.9rem}
+.pesan{max-width:560px;margin:56px auto;text-align:center;padding:0 16px}.pesan h2{font-size:1.2rem;text-transform:none;letter-spacing:0;margin:0 0 8px}.pesan p{color:var(--mut)}
+footer{padding:16px;text-align:center;font-size:.78rem;color:var(--mut)}
+.sr{position:absolute;left:-9999px}
+@media print{.bar{display:none}header{background:#fff;color:#000}}
+</style>
+</head>
+<body>
+<header><div class="in"><img src="img/logo-siloam.png" alt="Siloam"><div><h1>Direktori Dokter Spesialis</h1><p id="rs">Siloam Hospitals Lippo Cikarang</p></div></div></header>
+<div class="bar" id="bar" hidden><div class="in"><input type="search" id="q" placeholder="Cari nama atau spesialisasi…" aria-label="Cari dokter"><select id="sp" aria-label="Spesialisasi"><option value="">Semua spesialisasi</option></select><label class="cek"><input type="checkbox" id="oc"> Hanya yang on-call</label></div></div>
+<main><div class="in" id="isi"><div class="pesan"><h2>Memuat…</h2></div></div></main>
+<footer id="kaki"></footer>
+<script src="js/config.js"></script>
+<script src="js/dirpublik.js"></script>
+</body>
+</html>
